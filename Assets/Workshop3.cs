@@ -4,7 +4,7 @@ using FMOD.Studio;
 using STOP_MODE = FMOD.Studio.STOP_MODE;
 
 
-public class Workshop3 : MonoBehaviour
+/*public class Workshop3 : MonoBehaviour
 {
 
     public float timer = 5f;
@@ -48,4 +48,4 @@ public class Workshop3 : MonoBehaviour
         
         
     }
-}
+}*/
