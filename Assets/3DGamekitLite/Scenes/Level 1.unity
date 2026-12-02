@@ -525789,6 +525789,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58ba93eaa737dec45aa724df33e07efd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioTrigger
+  myStructVariable:
+    Event:
+      Guid:
+        Data1: 1207736870
+        Data2: 1122357571
+        Data3: -1924637556
+        Data4: -583037588
+      Path: event:/Outside
+    Parameter:
+      Name: Progression
+      Value: 2
+      ID:
+        data1: 0
+        data2: 0
 --- !u!65 &616856846
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1361099,19 +1361113,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 32bb84efb4776554aac9cd550d4cc147, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  Parameter:
-    Name: Progression
-    Value: 2
-    ID:
-      data1: 0
-      data2: 0
-  Event:
-    Guid:
-      Data1: 1207736870
-      Data2: 1122357571
-      Data3: -1924637556
-      Data4: -583037588
-    Path: event:/Outside
+  myStructVariable:
+    Event:
+      Guid:
+        Data1: 1207736870
+        Data2: 1122357571
+        Data3: -1924637556
+        Data4: -583037588
+      Path: event:/Outside
+    Parameter:
+      Name: Progression
+      Value: 2
+      ID:
+        data1: 0
+        data2: 0
+  myStructArray: []
 --- !u!4 &1589053826
 Transform:
   m_ObjectHideFlags: 0
