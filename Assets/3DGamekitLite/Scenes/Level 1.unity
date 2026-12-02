@@ -1361099,47 +1361099,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 32bb84efb4776554aac9cd550d4cc147, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  myStructVariable:
-    Event:
-      Guid:
-        Data1: 1207736870
-        Data2: 1122357571
-        Data3: -1924637556
-        Data4: -583037588
-      Path: event:/Outside
-    Parameter:
-      Name: Progression
-      Value: 0
-      ID:
-        data1: 0
-        data2: 0
-  myStructArray:
-  - Event:
-      Guid:
-        Data1: 1207736870
-        Data2: 1122357571
-        Data3: -1924637556
-        Data4: -583037588
-      Path: event:/Outside
-    Parameter:
-      Name: Progression
-      Value: 2
-      ID:
-        data1: 0
-        data2: 0
-  - Event:
-      Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
-    Parameter:
-      Name: 
-      Value: 0
-      ID:
-        data1: 0
-        data2: 0
+  Parameter:
+    Name: Progression
+    Value: 2
+    ID:
+      data1: 0
+      data2: 0
+  Event:
+    Guid:
+      Data1: 1207736870
+      Data2: 1122357571
+      Data3: -1924637556
+      Data4: -583037588
+    Path: event:/Outside
 --- !u!4 &1589053826
 Transform:
   m_ObjectHideFlags: 0
@@ -1370642,43 +1370614,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a9d38391ce7f95a428a2db4e9a38e0bf, type: 3}
---- !u!84 &1872572269
-RenderTexture:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  m_ImageContentsHash:
-    serializedVersion: 2
-    Hash: 00000000000000000000000000000000
-  m_IsAlphaChannelOptional: 0
-  serializedVersion: 6
-  m_Width: 390
-  m_Height: 390
-  m_AntiAliasing: 1
-  m_MipCount: -1
-  m_DepthStencilFormat: 90
-  m_ColorFormat: 4
-  m_MipMap: 0
-  m_GenerateMips: 1
-  m_SRGB: 1
-  m_UseDynamicScale: 0
-  m_UseDynamicScaleExplicit: 0
-  m_BindMS: 0
-  m_EnableCompatibleFormat: 1
-  m_EnableRandomWrite: 0
-  m_TextureSettings:
-    serializedVersion: 2
-    m_FilterMode: 1
-    m_Aniso: 1
-    m_MipBias: 0
-    m_WrapU: 1
-    m_WrapV: 1
-    m_WrapW: 1
-  m_Dimension: 2
-  m_VolumeDepth: 1
-  m_ShadowSamplingMode: 2
 --- !u!4 &1874077027 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4581174368300158, guid: cf5c497dab271a94ea67c68a4ff17901,
@@ -1375149,7 +1375084,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_TargetTexture
       value: 
-      objectReference: {fileID: 1872572269}
+      objectReference: {fileID: 0}
     - target: {fileID: 20411076524769582, guid: 0a184feab9d4a3c47be093de5e9e2964,
         type: 3}
       propertyPath: m_projectionMatrixMode
